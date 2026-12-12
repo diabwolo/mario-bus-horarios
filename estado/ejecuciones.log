@@ -126,3 +126,4 @@
 2026-12-11T10:57:44Z | ejecución #127 | evento=schedule | origen=- | cron='29 21 * * *' | acción=ciclo | paso=success | RESULTADO: OMITIDO [OMITIDO] · ya se comprobó hace menos de 20 h
 2026-12-11T16:20:03Z | ejecución #128 | evento=schedule | origen=- | cron='11 1 * * *' | acción=ciclo | paso=success | RESULTADO: OMITIDO [OMITIDO] · ya se comprobó hace menos de 20 h
 2026-12-11T21:00:47Z | ejecución #129 | evento=schedule | origen=- | cron='17 4 * * *' | acción=ciclo | paso=success | RESULTADO: OMITIDO [OMITIDO] · ya se comprobó hace menos de 20 h
+2026-12-12T01:53:29Z | ejecución #130 | evento=schedule | origen=- | cron='43 8 * * *' | acción=ciclo | paso=failure | RESULTADO: RECHAZADO [VALIDACION_DEL_CONTENIDO] · Servicio que había y ya no está (91): 181: caen más de un 50 % las expediciones los sábado; 193A: caen más de un 50 % las expediciones los lunes, martes, miércoles, jueve

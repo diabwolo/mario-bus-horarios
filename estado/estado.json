@@ -1,12 +1,12 @@
 {
   "publicable_es_prueba": true,
   "ultima_prueba_controlada": "2026-11-24T11:03:58+00:00",
-  "ultima_comprobacion": 1796954353.475208,
+  "ultima_comprobacion": 1797040403.029691,
   "fuente_meta": {
-    "modified": 1795539608000,
-    "size": 73639769
+    "modified": 1796983579000,
+    "size": 74077631
   },
   "tipo_publicable": "PRUEBA_CONTROLADA",
   "fallos_seguidos": 0,
-  "ultimo_intento": 1795572946.506014
+  "ultimo_intento": 1797040403.029691
 }
